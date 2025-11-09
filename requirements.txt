@@ -1,0 +1,2 @@
+fusepy>=3.0.1
+watchdog>=3.0.0
