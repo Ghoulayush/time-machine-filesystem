@@ -34,12 +34,14 @@ FileSystem/
 ## 🛠️ Installation
 
 1. **Clone the repository**:
+
    ```bash
-   git clone https://github.com/yourusername/tmfs.git
-   cd tmfs
+   git clone https://github.com/Ghoulayush/time-machine-filesystem.git
+   cd time-machine-filesystem
    ```
 
 2. **Install dependencies**:
+
    ```bash
    python -m venv .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
@@ -47,13 +49,14 @@ FileSystem/
    ```
 
 3. **Install FUSE** (if not already installed):
+
    ```bash
    # Ubuntu/Debian
    sudo apt-get install fuse libfuse-dev
-   
+
    # macOS
    brew install macfuse
-   
+
    # CentOS/RHEL
    sudo yum install fuse fuse-devel
    ```
@@ -169,18 +172,21 @@ python complete_integration.py
 ## 🏗️ Architecture
 
 ### Storage Layer (`testospbl/`)
+
 - **Block-based storage**: Files are stored in fixed-size blocks for efficiency
 - **SQLite metadata**: Version information, timestamps, and file relationships
 - **Deduplication**: Identical blocks are stored only once
 - **Compression**: Block-level compression support (planned)
 
 ### FUSE Layer (`fuse_layer/`)
+
 - **Transparent versioning**: Files are automatically versioned on modification
 - **Virtual directories**: `.versions/` directories provide access to file history
 - **Standard operations**: Full support for read, write, create, delete, etc.
 - **Performance optimized**: Efficient caching and lazy loading
 
 ### CLI Layer (`tmfs2/`)
+
 - **Modern interface**: Clean, intuitive command-line tools
 - **Rich output**: Detailed formatting and progress indicators
 - **Async support**: Non-blocking operations for large datasets
@@ -215,9 +221,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/tmfs/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/tmfs/discussions)
-- **Documentation**: [Wiki](https://github.com/yourusername/tmfs/wiki)
+- **Issues**: [GitHub Issues](https://github.com/Ghoulayush/time-machine-filesystem/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Ghoulayush/time-machine-filesystem/discussions)
+- **Documentation**: [Wiki](https://github.com/Ghoulayush/time-machine-filesystem/wiki)
 
 ---
 
